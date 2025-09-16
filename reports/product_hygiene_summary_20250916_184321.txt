@@ -1,0 +1,68 @@
+HEYZACK PRODUCT HYGIENE CHECK REPORT
+==================================================
+
+Report Generated: 2025-09-16T18:43:21.288613
+Input File: smart_home_products_enhanced_20250916_183517.csv
+Compliance Status: NON-COMPLIANT
+
+SUMMARY:
+  Total Products Checked: 77
+  Total Issues Found: 255
+
+ISSUE BREAKDOWN:
+  ❌ Vendor Name Violations: 4
+  ❌ Model ID Violations: 20
+  ❌ Missing HeyZack References: 77
+  ❌ Incorrect Manufacturers: 77
+  ❌ Incorrect Brands: 77
+
+CRITICAL ISSUES REQUIRING IMMEDIATE ATTENTION:
+--------------------------------------------------
+
+🚨 VENDOR NAME VIOLATIONS (4 products):
+  Row 36: nan
+    - Sales Description: Found '['TUYA']'
+  Row 37: nan
+    - Sales Description: Found '['TUYA']'
+  Row 38: nan
+    - Sales Description: Found '['Tuya']'
+  Row 39: nan
+    - Sales Description: Found '['Tuya']'
+
+🚨 MODEL ID VIOLATIONS (20 products):
+  Row 2: nan
+    - Sales Description: Found '['IPB193']'
+    - Sales Description: Found '['IPB193']'
+  Row 3: nan
+    - Sales Description: Found '['IPC210']'
+    - Sales Description: Found '['IPC210']'
+  Row 4: nan
+    - Sales Description: Found '['SC155-WQ3']'
+    - Sales Description: Found '['SC155-WQ3']'
+  Row 5: nan
+    - Sales Description: Found '['SC106-WL3']'
+    - Sales Description: Found '['SC106-WL3']'
+  Row 6: nan
+    - Sales Description: Found '['SF254-WC2']'
+    - Sales Description: Found '['SF254-WC2']'
+
+🚨 MISSING HEYZACK REFERENCES (77 products):
+  Row 2: nan (SKU: True)
+  Row 3: nan (SKU: True)
+  Row 4: nan (SKU: True)
+  Row 5: nan (SKU: True)
+  Row 6: nan (SKU: True)
+
+🚨 INCORRECT MANUFACTURERS (77 products):
+  Row 2: nan - Current: ''
+  Row 3: nan - Current: ''
+  Row 4: nan - Current: ''
+  Row 5: nan - Current: ''
+  Row 6: nan - Current: ''
+
+🚨 INCORRECT BRANDS (77 products):
+  Row 2: nan - Current: 'g'
+  Row 3: nan - Current: 'g'
+  Row 4: nan - Current: 'g'
+  Row 5: nan - Current: 'g'
+  Row 6: nan - Current: 'g'

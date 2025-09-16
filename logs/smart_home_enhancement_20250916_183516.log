@@ -1,0 +1,77 @@
+2025-09-16 18:35:16,077 - INFO - Starting Smart Home Header Enhancement Process
+2025-09-16 18:35:16,255 - INFO - Loaded CSV with 77 rows and 40 columns
+2025-09-16 18:35:16,256 - INFO - Current headers: ['Item Name', 'Sales Description', 'Selling Price', 'Is Returnable Item', 'Status', 'Brand', 'Manufacturer', 'Product Type', 'Item Type', 'Sales Account', 'Unit', 'SKU', 'UPC', 'EAN', 'ISBN', 'Part Number', 'Purchase Description', 'Purchase Price', 'Purchase Account', 'Inventory Account', 'Inventory Valuation Method', 'Reorder Level', 'Preferred Vendor', 'Opening Stock', 'Opening Stock Value', 'Is Receivable Service', 'Is Combo Product', 'Package Weight', 'Package Length', 'Package Width', 'Package Height', 'Weight Unit', 'Dimension Unit', 'Tax Name', 'Tax Type', 'Tax Percentage', 'Purchase Tax Name', 'Purchase Tax Type', 'Purchase Tax Percentage', 'Enable Bin Tracking']
+2025-09-16 18:35:16,256 - INFO - Adding smart home integration headers...
+2025-09-16 18:35:16,256 - INFO - Adding 68 new headers
+2025-09-16 18:35:16,257 - INFO - Adding header: Metafield: smart_home.automations [namespace:key]
+2025-09-16 18:35:16,273 - INFO - Adding header: Metafield: device.trigger_conditions
+2025-09-16 18:35:16,282 - INFO - Adding header: Metafield: device.response_actions
+2025-09-16 18:35:16,292 - INFO - Adding header: Metafield: automation.rule_definitions
+2025-09-16 18:35:16,309 - INFO - Adding header: Metafield: automation.intelligent_detection
+2025-09-16 18:35:16,317 - INFO - Adding header: Metafield: automation.scheduling_capabilities
+2025-09-16 18:35:16,330 - INFO - Adding header: Metafield: automation.sensor_integration
+2025-09-16 18:35:16,344 - INFO - Adding header: Metafield: automation.alert_customization
+2025-09-16 18:35:16,389 - INFO - Adding header: Metafield: automation.energy_management
+2025-09-16 18:35:16,405 - INFO - Adding header: Metafield: automation.adaptive_learning
+2025-09-16 18:35:16,460 - INFO - Adding header: Metafield: automation.geofencing_support
+2025-09-16 18:35:16,495 - INFO - Adding header: Metafield: automation.weather_integration
+2025-09-16 18:35:16,537 - INFO - Adding header: Metafield: smart_home.connected_scenes [namespace:key]
+2025-09-16 18:35:16,549 - INFO - Adding header: Metafield: scenes.participation_roles
+2025-09-16 18:35:16,574 - INFO - Adding header: Metafield: scenes.activation_methods
+2025-09-16 18:35:16,614 - INFO - Adding header: Metafield: scenes.compatible_devices
+2025-09-16 18:35:16,645 - INFO - Adding header: Metafield: scenes.coordination_protocols
+2025-09-16 18:35:16,654 - INFO - Adding header: Metafield: scenes.security_integration
+2025-09-16 18:35:16,666 - INFO - Adding header: Metafield: scenes.lighting_automation
+2025-09-16 18:35:16,695 - INFO - Adding header: Metafield: scenes.climate_control
+2025-09-16 18:35:16,711 - INFO - Adding header: Metafield: scenes.entertainment_sync
+2025-09-16 18:35:16,732 - INFO - Adding header: Metafield: scenes.emergency_protocols
+2025-09-16 18:35:16,742 - INFO - Adding header: Metafield: device.multi_device_coordination
+2025-09-16 18:35:16,757 - INFO - Adding header: Metafield: device.cross_device_communication
+2025-09-16 18:35:16,771 - INFO - Adding header: Metafield: device.ecosystem_roles
+2025-09-16 18:35:16,783 - INFO - Adding header: Metafield: device.hub_requirements
+2025-09-16 18:35:16,791 - INFO - Adding header: Metafield: device.mesh_network_support
+2025-09-16 18:35:16,802 - INFO - Adding header: Metafield: device.device_grouping
+2025-09-16 18:35:16,827 - INFO - Adding header: Metafield: device.synchronized_actions
+2025-09-16 18:35:16,836 - INFO - Adding header: Metafield: device.failover_capabilities
+2025-09-16 18:35:16,850 - INFO - Adding header: Metafield: user_experience.voice_control
+2025-09-16 18:35:16,875 - INFO - Adding header: Metafield: user_experience.mobile_app_features
+2025-09-16 18:35:16,890 - INFO - Adding header: Metafield: user_experience.two_way_audio
+2025-09-16 18:35:16,900 - INFO - Adding header: Metafield: user_experience.remote_monitoring
+2025-09-16 18:35:16,910 - INFO - Adding header: Metafield: user_experience.smart_notifications
+2025-09-16 18:35:16,916 - INFO - Adding header: Metafield: user_experience.family_sharing
+2025-09-16 18:35:16,926 - INFO - Adding header: Metafield: user_experience.offline_functionality
+2025-09-16 18:35:16,933 - INFO - Adding header: Metafield: user_experience.touchscreen_control
+2025-09-16 18:35:16,950 - INFO - Adding header: Metafield: user_experience.gesture_control
+2025-09-16 18:35:16,997 - INFO - Adding header: Metafield: user_experience.customizable_interface
+2025-09-16 18:35:17,011 - INFO - Adding header: Metafield: user_experience.learning_preferences
+2025-09-16 18:35:17,022 - INFO - Adding header: Metafield: user_experience.accessibility_features
+2025-09-16 18:35:17,039 - INFO - Adding header: Metafield: smart_home.compatibility
+2025-09-16 18:35:17,052 - INFO - Adding header: Metafield: smart_home.integration_platforms
+2025-09-16 18:35:17,067 - INFO - Adding header: Metafield: device.connectivity_protocols
+2025-09-16 18:35:17,089 - INFO - Adding header: Metafield: platform.apple_homekit
+2025-09-16 18:35:17,108 - INFO - Adding header: Metafield: platform.google_assistant
+2025-09-16 18:35:17,126 - INFO - Adding header: Metafield: platform.amazon_alexa
+2025-09-16 18:35:17,148 - INFO - Adding header: Metafield: platform.samsung_smartthings
+2025-09-16 18:35:17,200 - INFO - Adding header: Metafield: platform.matter_support
+2025-09-16 18:35:17,225 - INFO - Adding header: Metafield: mm-google-shopping.custom_label_0
+2025-09-16 18:35:17,256 - INFO - Adding header: Metafield: mm-google-shopping.custom_label_1
+2025-09-16 18:35:17,283 - INFO - Adding header: Metafield: mm-google-shopping.custom_label_2
+2025-09-16 18:35:17,306 - INFO - Adding header: Metafield: mm-google-shopping.custom_label_3
+2025-09-16 18:35:17,325 - INFO - Adding header: Metafield: mm-google-shopping.custom_label_4
+2025-09-16 18:35:17,355 - INFO - Adding header: Metafield: mm-google-shopping.product_highlight
+2025-09-16 18:35:17,435 - INFO - Adding header: Metafield: mm-google-shopping.lifestyle_image_link
+2025-09-16 18:35:17,443 - INFO - Adding header: Metafield: mm-google-shopping.energy_efficiency_class
+2025-09-16 18:35:17,452 - INFO - Adding header: Metafield: mm-google-shopping.unit_pricing_measure
+2025-09-16 18:35:17,471 - INFO - Adding header: Metafield: mm-google-shopping.installment
+2025-09-16 18:35:17,478 - INFO - Adding header: Metafield: shopify--discovery--product_recommendation.related_products
+2025-09-16 18:35:17,485 - INFO - Adding header: Metafield: shopify--discovery--product_recommendation.complementary_products
+2025-09-16 18:35:17,491 - INFO - Adding header: Metafield: descriptors.care_guide
+2025-09-16 18:35:17,497 - INFO - Adding header: Metafield: descriptors.size_guide
+2025-09-16 18:35:17,503 - INFO - Adding header: Metafield: descriptors.subtitle
+2025-09-16 18:35:17,509 - INFO - Adding header: Metafield: custom.key_benefits
+2025-09-16 18:35:17,519 - INFO - Adding header: Metafield: custom.compatibility_info
+2025-09-16 18:35:17,525 - INFO - Adding header: Metafield: custom.installation_guide
+2025-09-16 18:35:17,532 - INFO - Enhanced CSV now has 108 columns
+2025-09-16 18:35:17,559 - INFO - Enhanced CSV saved to: smart_home_products_enhanced_20250916_183517.csv
+2025-09-16 18:35:17,560 - INFO - Enhancement complete! Report saved to: reports/smart_home_enhancement_report_20250916_183517.json
+2025-09-16 18:35:17,560 - INFO - Added 68 headers to 77 products

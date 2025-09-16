@@ -1,0 +1,90 @@
+2025-09-16 18:44:50,595 - INFO - Product Data Cleaner initialized. Log file: logs/product_data_cleaning_20250916_184450.log
+2025-09-16 18:44:50,627 - INFO - Loaded 77 products from smart_home_products_enhanced_20250916_183517.csv
+2025-09-16 18:44:50,628 - INFO - Identified 68 metafield columns
+2025-09-16 18:44:50,628 - INFO - Starting comprehensive data cleaning...
+2025-09-16 18:44:50,628 - INFO - Cleaning content fields...
+2025-09-16 18:44:50,633 - INFO - Cleaning field: Item Name
+2025-09-16 18:44:50,642 - INFO - Cleaning field: Sales Description
+2025-09-16 18:44:50,652 - INFO - Cleaning field: Purchase Description
+2025-09-16 18:44:50,657 - INFO - Cleaning field: Product Type
+2025-09-16 18:44:50,663 - INFO - Cleaning field: Part Number
+2025-09-16 18:44:50,667 - INFO - Cleaning metafield columns...
+2025-09-16 18:44:50,668 - INFO - Cleaning metafield: Metafield: smart_home.automations [namespace:key]
+2025-09-16 18:44:50,673 - INFO - Cleaning metafield: Metafield: device.trigger_conditions
+2025-09-16 18:44:50,677 - INFO - Cleaning metafield: Metafield: device.response_actions
+2025-09-16 18:44:50,682 - INFO - Cleaning metafield: Metafield: automation.rule_definitions
+2025-09-16 18:44:50,686 - INFO - Cleaning metafield: Metafield: automation.intelligent_detection
+2025-09-16 18:44:50,691 - INFO - Cleaning metafield: Metafield: automation.scheduling_capabilities
+2025-09-16 18:44:50,696 - INFO - Cleaning metafield: Metafield: automation.sensor_integration
+2025-09-16 18:44:50,701 - INFO - Cleaning metafield: Metafield: automation.alert_customization
+2025-09-16 18:44:50,705 - INFO - Cleaning metafield: Metafield: automation.energy_management
+2025-09-16 18:44:50,710 - INFO - Cleaning metafield: Metafield: automation.adaptive_learning
+2025-09-16 18:44:50,714 - INFO - Cleaning metafield: Metafield: automation.geofencing_support
+2025-09-16 18:44:50,718 - INFO - Cleaning metafield: Metafield: automation.weather_integration
+2025-09-16 18:44:50,722 - INFO - Cleaning metafield: Metafield: smart_home.connected_scenes [namespace:key]
+2025-09-16 18:44:50,728 - INFO - Cleaning metafield: Metafield: scenes.participation_roles
+2025-09-16 18:44:50,731 - INFO - Cleaning metafield: Metafield: scenes.activation_methods
+2025-09-16 18:44:50,738 - INFO - Cleaning metafield: Metafield: scenes.compatible_devices
+2025-09-16 18:44:50,742 - INFO - Cleaning metafield: Metafield: scenes.coordination_protocols
+2025-09-16 18:44:50,748 - INFO - Cleaning metafield: Metafield: scenes.security_integration
+2025-09-16 18:44:50,758 - INFO - Cleaning metafield: Metafield: scenes.lighting_automation
+2025-09-16 18:44:50,774 - INFO - Cleaning metafield: Metafield: scenes.climate_control
+2025-09-16 18:44:50,838 - INFO - Cleaning metafield: Metafield: scenes.entertainment_sync
+2025-09-16 18:44:50,846 - INFO - Cleaning metafield: Metafield: scenes.emergency_protocols
+2025-09-16 18:44:50,860 - INFO - Cleaning metafield: Metafield: device.multi_device_coordination
+2025-09-16 18:44:50,909 - INFO - Cleaning metafield: Metafield: device.cross_device_communication
+2025-09-16 18:44:50,915 - INFO - Cleaning metafield: Metafield: device.ecosystem_roles
+2025-09-16 18:44:50,923 - INFO - Cleaning metafield: Metafield: device.hub_requirements
+2025-09-16 18:44:50,928 - INFO - Cleaning metafield: Metafield: device.mesh_network_support
+2025-09-16 18:44:50,964 - INFO - Cleaning metafield: Metafield: device.device_grouping
+2025-09-16 18:44:50,969 - INFO - Cleaning metafield: Metafield: device.synchronized_actions
+2025-09-16 18:44:50,973 - INFO - Cleaning metafield: Metafield: device.failover_capabilities
+2025-09-16 18:44:50,977 - INFO - Cleaning metafield: Metafield: user_experience.voice_control
+2025-09-16 18:44:50,982 - INFO - Cleaning metafield: Metafield: user_experience.mobile_app_features
+2025-09-16 18:44:50,987 - INFO - Cleaning metafield: Metafield: user_experience.two_way_audio
+2025-09-16 18:44:50,991 - INFO - Cleaning metafield: Metafield: user_experience.remote_monitoring
+2025-09-16 18:44:50,995 - INFO - Cleaning metafield: Metafield: user_experience.smart_notifications
+2025-09-16 18:44:51,001 - INFO - Cleaning metafield: Metafield: user_experience.family_sharing
+2025-09-16 18:44:51,005 - INFO - Cleaning metafield: Metafield: user_experience.offline_functionality
+2025-09-16 18:44:51,011 - INFO - Cleaning metafield: Metafield: user_experience.touchscreen_control
+2025-09-16 18:44:51,016 - INFO - Cleaning metafield: Metafield: user_experience.gesture_control
+2025-09-16 18:44:51,021 - INFO - Cleaning metafield: Metafield: user_experience.customizable_interface
+2025-09-16 18:44:51,025 - INFO - Cleaning metafield: Metafield: user_experience.learning_preferences
+2025-09-16 18:44:51,029 - INFO - Cleaning metafield: Metafield: user_experience.accessibility_features
+2025-09-16 18:44:51,034 - INFO - Cleaning metafield: Metafield: smart_home.compatibility
+2025-09-16 18:44:51,040 - INFO - Cleaning metafield: Metafield: smart_home.integration_platforms
+2025-09-16 18:44:51,045 - INFO - Cleaning metafield: Metafield: device.connectivity_protocols
+2025-09-16 18:44:51,050 - INFO - Cleaning metafield: Metafield: platform.apple_homekit
+2025-09-16 18:44:51,055 - INFO - Cleaning metafield: Metafield: platform.google_assistant
+2025-09-16 18:44:51,061 - INFO - Cleaning metafield: Metafield: platform.amazon_alexa
+2025-09-16 18:44:51,067 - INFO - Cleaning metafield: Metafield: platform.samsung_smartthings
+2025-09-16 18:44:51,074 - INFO - Cleaning metafield: Metafield: platform.matter_support
+2025-09-16 18:44:51,078 - INFO - Cleaning metafield: Metafield: mm-google-shopping.custom_label_0
+2025-09-16 18:44:51,081 - INFO - Cleaning metafield: Metafield: mm-google-shopping.custom_label_1
+2025-09-16 18:44:51,084 - INFO - Cleaning metafield: Metafield: mm-google-shopping.custom_label_2
+2025-09-16 18:44:51,086 - INFO - Cleaning metafield: Metafield: mm-google-shopping.custom_label_3
+2025-09-16 18:44:51,089 - INFO - Cleaning metafield: Metafield: mm-google-shopping.custom_label_4
+2025-09-16 18:44:51,091 - INFO - Cleaning metafield: Metafield: mm-google-shopping.product_highlight
+2025-09-16 18:44:51,094 - INFO - Cleaning metafield: Metafield: mm-google-shopping.lifestyle_image_link
+2025-09-16 18:44:51,098 - INFO - Cleaning metafield: Metafield: mm-google-shopping.energy_efficiency_class
+2025-09-16 18:44:51,103 - INFO - Cleaning metafield: Metafield: mm-google-shopping.unit_pricing_measure
+2025-09-16 18:44:51,108 - INFO - Cleaning metafield: Metafield: mm-google-shopping.installment
+2025-09-16 18:44:51,118 - INFO - Cleaning metafield: Metafield: shopify--discovery--product_recommendation.related_products
+2025-09-16 18:44:51,130 - INFO - Cleaning metafield: Metafield: shopify--discovery--product_recommendation.complementary_products
+2025-09-16 18:44:51,137 - INFO - Cleaning metafield: Metafield: descriptors.care_guide
+2025-09-16 18:44:51,142 - INFO - Cleaning metafield: Metafield: descriptors.size_guide
+2025-09-16 18:44:51,147 - INFO - Cleaning metafield: Metafield: descriptors.subtitle
+2025-09-16 18:44:51,152 - INFO - Cleaning metafield: Metafield: custom.key_benefits
+2025-09-16 18:44:51,156 - INFO - Cleaning metafield: Metafield: custom.compatibility_info
+2025-09-16 18:44:51,171 - INFO - Cleaning metafield: Metafield: custom.installation_guide
+2025-09-16 18:44:51,176 - INFO - Updating manufacturer and brand fields...
+2025-09-16 18:44:51,187 - INFO - Generating HeyZack reference numbers...
+2025-09-16 18:44:51,195 - INFO - Data cleaning completed successfully
+2025-09-16 18:44:51,195 - INFO - Vendor names removed: 4
+2025-09-16 18:44:51,195 - INFO - Model IDs removed: 20
+2025-09-16 18:44:51,195 - INFO - Manufacturers updated: 77
+2025-09-16 18:44:51,195 - INFO - Brands updated: 77
+2025-09-16 18:44:51,196 - INFO - HeyZack references generated: 77
+2025-09-16 18:44:51,225 - INFO - Cleaned data saved to: smart_home_products_cleaned_20250916_184451.csv
+2025-09-16 18:44:51,226 - INFO - Cleaning report saved to: reports/product_cleaning_report_20250916_184451.json
+2025-09-16 18:44:51,226 - INFO - Summary report saved to: reports/product_cleaning_summary_20250916_184451.txt

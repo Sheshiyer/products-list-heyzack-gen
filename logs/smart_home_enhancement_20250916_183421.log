@@ -1,0 +1,6 @@
+2025-09-16 18:34:21,514 - INFO - Starting Smart Home Header Enhancement Process
+2025-09-16 18:34:22,832 - INFO - Loaded CSV with 77 rows and 40 columns
+2025-09-16 18:34:22,837 - INFO - Current headers: ['Item Name', 'Sales Description', 'Selling Price', 'Is Returnable Item', 'Status', 'Brand', 'Manufacturer', 'Product Type', 'Item Type', 'Sales Account', 'Unit', 'SKU', 'UPC', 'EAN', 'ISBN', 'Part Number', 'Purchase Description', 'Purchase Price', 'Purchase Account', 'Inventory Account', 'Inventory Valuation Method', 'Reorder Level', 'Preferred Vendor', 'Opening Stock', 'Opening Stock Value', 'Is Receivable Service', 'Is Combo Product', 'Package Weight', 'Package Length', 'Package Width', 'Package Height', 'Weight Unit', 'Dimension Unit', 'Tax Name', 'Tax Type', 'Tax Percentage', 'Purchase Tax Name', 'Purchase Tax Type', 'Purchase Tax Percentage', 'Enable Bin Tracking']
+2025-09-16 18:34:22,866 - INFO - Adding smart home integration headers...
+2025-09-16 18:34:22,867 - INFO - Adding 68 new headers
+2025-09-16 18:34:22,875 - INFO - Adding header: Metafield: smart_home.automations [namespace:key]
