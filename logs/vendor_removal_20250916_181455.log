@@ -1,0 +1,12 @@
+2025-09-16 18:14:55,738 - INFO - Vendor Removal Processor initialized. Log file: /Users/magenarayan/products/logs/vendor_removal_20250916_181455.log
+2025-09-16 18:14:55,739 - INFO - Starting vendor removal processing: /Users/magenarayan/products/product-selection.csv
+2025-09-16 18:14:55,749 - INFO - Loaded 129 products from /Users/magenarayan/products/product-selection.csv
+2025-09-16 18:14:55,824 - INFO - Processed 100/129 products...
+2025-09-16 18:14:55,846 - INFO - Cleaned data saved to: /Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_181455.csv
+2025-09-16 18:14:55,847 - INFO - Processing report saved to: /Users/magenarayan/products/reports/vendor_removal_report_20250916_181455.json
+2025-09-16 18:14:55,847 - INFO - === VENDOR REMOVAL PROCESSING COMPLETE ===
+2025-09-16 18:14:55,847 - INFO - Total products processed: 129
+2025-09-16 18:14:55,847 - INFO - Products cleaned: 39
+2025-09-16 18:14:55,847 - INFO - Vendor references removed: 72
+2025-09-16 18:14:55,847 - INFO - Fields processed: 62
+2025-09-16 18:14:55,847 - INFO - Cleanup percentage: 30.23%

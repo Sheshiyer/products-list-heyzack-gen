@@ -1,0 +1,12 @@
+2025-09-16 18:14:55,959 - INFO - SEO Optimizer initialized. Log file:
+ logs/seo_optimization_20250916_181455.log
+2025-09-16 18:14:55,961 - INFO - Starting SEO optimization: /Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_181455.csv
+2025-09-16 18:14:55,966 - INFO - Processed 50/50 products...
+2025-09-16 18:14:55,974 - INFO - Processed 100/100 products...
+2025-09-16 18:14:55,977 - INFO - Loaded 129 products from /Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_181455.csv
+2025-09-16 18:14:55,984 - INFO - SEO-optimized data saved to: intermediate_files/product-selection-vendor-cleaned_20250916_181455-seo-optimized_20250916_181455.csv
+2025-09-16 18:14:55,985 - INFO - SEO optimization report saved to: reports/seo_optimization_report_20250916_181455.json
+2025-09-16 18:14:55,985 - INFO - === SEO OPTIMIZATION COMPLETE ===
+2025-09-16 18:14:55,985 - INFO - Total products processed: 129
+2025-09-16 18:14:55,985 - INFO - Products optimized: 129
+2025-09-16 18:14:55,985 - INFO - Optimization rate: 100.0%

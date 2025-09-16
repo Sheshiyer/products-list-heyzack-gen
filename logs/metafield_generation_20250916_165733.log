@@ -1,0 +1,12 @@
+2025-09-16 16:57:33,052 - INFO - Metafield Generator initialized. Log file:
+ logs/metafield_generation_20250916_165733.log
+2025-09-16 16:57:33,052 - INFO - Starting metafield generation: intermediate_files/product-selection-vendor-cleaned_20250916_165402-seo-optimized_20250916_165540.csv
+2025-09-16 16:57:33,057 - INFO - Processed 50/50 products...
+2025-09-16 16:57:33,061 - INFO - Processed 100/100 products...
+2025-09-16 16:57:33,063 - INFO - Loaded 129 products from intermediate_files/product-selection-vendor-cleaned_20250916_165402-seo-optimized_20250916_165540.csv
+2025-09-16 16:57:33,069 - INFO - Enhanced data with metafields saved to: intermediate_files/product-selection-vendor-cleaned_20250916_165402-seo-optimized_20250916_165540-with-metafields_20250916_165733.csv
+2025-09-16 16:57:33,069 - INFO - Metafield generation report saved to: reports/metafield_generation_report_20250916_165733.json
+2025-09-16 16:57:33,069 - INFO - === METAFIELD GENERATION COMPLETE ===
+2025-09-16 16:57:33,069 - INFO - Total products processed: 129
+2025-09-16 16:57:33,069 - INFO - Metafields generated: 1286
+2025-09-16 16:57:33,069 - INFO - Average metafields per product: 10.0

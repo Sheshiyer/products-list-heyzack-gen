@@ -1,0 +1,39 @@
+SHOPIFY CSV VALIDATION REPORT
+==================================================
+File: smart_home_products_shopify_ready_20250903_121343.csv
+Generated: 2025-09-03 12:15:18
+
+STATISTICS:
+--------------------
+Total Products: 77
+Total Columns: 73
+
+ERRORS (6):
+--------------------
+❌ Duplicate handles found: ['indoor-rotatable-camera', 'indoor-rotatable-camera', 'indoor-rotatable-camera', 'outdoor-camera', 'outdoor-camera', 'outdoor-wi-fi-battery-camera', 'outdoor-4g-battery-camera', 'intelligent-control-panel', 'multi-functional-intelligent-central-control-screen', '5-inch-high-fidelity-ceiling-horn', 'zigbee-intelligent-thermostat', 'tuya-zigbee', 'tuya-zigbee']
+❌ Duplicate HeyZack reference IDs found: 12 duplicates
+❌ Vendor names found in descriptions: 6 instances
+❌ Row 57: TUYA found in description
+❌ Row 58: TUYA found in description
+❌ Row 60: tuya found in description
+
+WARNINGS (2):
+--------------------
+⚠️  Variant Price: 21 empty values found
+⚠️  Invalid HeyZack reference formats: ['HZ-SS-CONACC02', 'HZ-SS-CAMINT01', 'HZ-SS-CAMINT02', 'HZ-SS-CAMEX01', 'HZ-SS-CAMEX08']...
+
+INFO (9):
+--------------------
+ℹ️  CSV contains 77 products
+ℹ️  All required Shopify headers present
+ℹ️  All metafield headers present
+ℹ️  Handle: All values populated
+ℹ️  Title: All values populated
+ℹ️  Vendor: All values populated
+ℹ️  All handles have valid format
+ℹ️  All prices have valid format
+ℹ️  ✓ Vendor field correctly set to 'HeyZack'
+
+OVERALL STATUS:
+--------------------
+❌ ISSUES FOUND - Fix errors before importing

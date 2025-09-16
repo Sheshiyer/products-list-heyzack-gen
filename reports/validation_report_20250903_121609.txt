@@ -1,0 +1,36 @@
+SHOPIFY CSV VALIDATION REPORT
+==================================================
+File: smart_home_products_shopify_ready_fixed.csv
+Generated: 2025-09-03 12:16:09
+
+STATISTICS:
+--------------------
+Total Products: 77
+Total Columns: 73
+
+ERRORS (1):
+--------------------
+❌ Duplicate HeyZack reference IDs found: 3 duplicates
+
+WARNINGS (1):
+--------------------
+⚠️  Variant Price: 21 empty values found
+
+INFO (12):
+--------------------
+ℹ️  CSV contains 77 products
+ℹ️  No duplicate handles found
+ℹ️  All required Shopify headers present
+ℹ️  All metafield headers present
+ℹ️  Handle: All values populated
+ℹ️  Title: All values populated
+ℹ️  Vendor: All values populated
+ℹ️  All handles have valid format
+ℹ️  All prices have valid format
+ℹ️  ✓ Vendor field correctly set to 'HeyZack'
+ℹ️  ✓ All HeyZack reference IDs have correct format
+ℹ️  ✓ No vendor names found in product descriptions
+
+OVERALL STATUS:
+--------------------
+❌ ISSUES FOUND - Fix errors before importing

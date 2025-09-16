@@ -1,0 +1,16 @@
+{
+  "timestamp": "2025-09-16T16:58:51.365989",
+  "input_file": "/Users/magenarayan/products/product-selection.csv",
+  "output_file": "/Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_165851.csv",
+  "statistics": {
+    "total_products": 129,
+    "products_cleaned": 39,
+    "vendor_references_removed": 72,
+    "fields_processed": 62
+  },
+  "processing_summary": {
+    "success": true,
+    "cleanup_percentage": 30.23,
+    "avg_removals_per_product": 0.56
+  }
+}

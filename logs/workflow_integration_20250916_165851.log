@@ -1,0 +1,25 @@
+2025-09-16 16:58:51,305 - INFO - Workflow Integrator initialized. Log file:
+ logs/workflow_integration_20250916_165851.log
+2025-09-16 16:58:51,305 - INFO - Starting complete workflow processing: product-selection.csv
+2025-09-16 16:58:51,308 - INFO - Input file validated: 129 products found
+2025-09-16 16:58:51,308 - INFO - Step 1/3: Vendor Removal
+2025-09-16 16:58:51,308 - INFO - Starting Vendor Removal: Remove vendor names while preserving Heyzack references
+2025-09-16 16:58:51,370 - INFO - Vendor Removal completed successfully: /Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_165851.csv
+2025-09-16 16:58:51,370 - INFO - Step 1 completed. Output: /Users/magenarayan/products/intermediate_files/product-selection-vendor-cleaned_20250916_165851.csv
+2025-09-16 16:58:51,370 - INFO - Step 2/3: SEO Optimization
+2025-09-16 16:58:51,370 - INFO - Starting SEO Optimization: Add SEO-optimized titles, descriptions, and keywords
+2025-09-16 16:58:51,407 - INFO - SEO Optimization completed successfully: intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851.csv
+2025-09-16 16:58:51,408 - INFO - Step 2 completed. Output: intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851.csv
+2025-09-16 16:58:51,408 - INFO - Step 3/3: Metafield Generation
+2025-09-16 16:58:51,408 - INFO - Starting Metafield Generation: Generate Shopify metafields based on product data
+2025-09-16 16:58:51,453 - INFO - Metafield Generation completed successfully: intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851-with-metafields_20250916_165851.csv
+2025-09-16 16:58:51,453 - INFO - Step 3 completed. Output: intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851-with-metafields_20250916_165851.csv
+2025-09-16 16:58:51,460 - INFO - Workflow report saved to: reports/workflow_complete_report_20250916_165851.json
+2025-09-16 16:58:51,460 - INFO - === COMPLETE WORKFLOW FINISHED ===
+2025-09-16 16:58:51,460 - INFO - Input file: product-selection.csv
+2025-09-16 16:58:51,460 - INFO - Final output: intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851-with-metafields_20250916_165851.csv
+2025-09-16 16:58:51,460 - INFO - Steps completed: 3/3
+2025-09-16 16:58:51,460 - INFO - Products processed: 129
+2025-09-16 16:58:51,460 - INFO - Success rate: 100.0%
+2025-09-16 16:58:51,460 - INFO - Creating Shopify-ready export: intermediate_files/shopify_ready_export_20250916_165851.csv
+2025-09-16 16:58:51,466 - INFO - Shopify-ready export created: intermediate_files/shopify_ready_export_20250916_165851.csv

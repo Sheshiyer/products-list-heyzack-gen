@@ -1,0 +1,12 @@
+Zoho Inventory CSV Validation Report
+Generated: 2025-09-03 17:45:51
+File: heyzack_products_zoho_inventory_FIXED.csv
+
+Products: 77
+Columns: 36
+Critical Errors: 0
+Data Issues: 0
+Warnings: 1
+
+Warnings:
+  - Selling Price: 21 empty values - Price is required for sales

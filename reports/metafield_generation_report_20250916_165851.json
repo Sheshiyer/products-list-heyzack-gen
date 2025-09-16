@@ -1,0 +1,81 @@
+{
+  "input_file": "intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851.csv",
+  "output_file": "intermediate_files/product-selection-vendor-cleaned_20250916_165851-seo-optimized_20250916_165851-with-metafields_20250916_165851.csv",
+  "timestamp": "20250916_165851",
+  "total_products": 129,
+  "metafields_generated": 1286,
+  "metafield_types": [
+    "technical_specs",
+    "installation_type",
+    "power_source",
+    "connectivity",
+    "compatibility",
+    "warranty_info",
+    "key_benefits",
+    "use_cases",
+    "setup_difficulty",
+    "smart_home_integration"
+  ],
+  "metafield_definitions": {
+    "technical_specs": {
+      "namespace": "custom",
+      "key": "technical_specifications",
+      "type": "multi_line_text_field",
+      "description": "Technical specifications and features"
+    },
+    "installation_type": {
+      "namespace": "custom",
+      "key": "installation_type",
+      "type": "single_line_text_field",
+      "description": "Installation method (DIY, Professional, etc.)"
+    },
+    "power_source": {
+      "namespace": "custom",
+      "key": "power_source",
+      "type": "single_line_text_field",
+      "description": "Power source type"
+    },
+    "connectivity": {
+      "namespace": "custom",
+      "key": "connectivity",
+      "type": "single_line_text_field",
+      "description": "Communication protocol (WiFi, Bluetooth, etc.)"
+    },
+    "compatibility": {
+      "namespace": "custom",
+      "key": "compatibility",
+      "type": "multi_line_text_field",
+      "description": "Compatible systems and platforms"
+    },
+    "warranty_info": {
+      "namespace": "custom",
+      "key": "warranty_information",
+      "type": "single_line_text_field",
+      "description": "Warranty period and coverage"
+    },
+    "key_benefits": {
+      "namespace": "custom",
+      "key": "key_benefits",
+      "type": "multi_line_text_field",
+      "description": "Main product benefits and selling points"
+    },
+    "use_cases": {
+      "namespace": "custom",
+      "key": "use_cases",
+      "type": "multi_line_text_field",
+      "description": "Common use cases and applications"
+    },
+    "setup_difficulty": {
+      "namespace": "custom",
+      "key": "setup_difficulty",
+      "type": "single_line_text_field",
+      "description": "Setup difficulty level (Easy, Medium, Advanced)"
+    },
+    "smart_home_integration": {
+      "namespace": "custom",
+      "key": "smart_home_integration",
+      "type": "multi_line_text_field",
+      "description": "Smart home platform compatibility"
+    }
+  }
+}
