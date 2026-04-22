@@ -1,0 +1,746 @@
+{
+  "timestamp": "2025-09-16T19:48:45.452987",
+  "csv_file": "smart_home_products_intelligent_metafields_fixed.csv",
+  "total_metafield_columns": 68,
+  "misaligned_columns": 1,
+  "mapping_issues": [
+    {
+      "metafield_key": "device.trigger_conditions",
+      "column": "Metafield: device.trigger_conditions",
+      "expected_patterns": [
+        "motion",
+        "temperature",
+        "humidity",
+        "light",
+        "sound",
+        "trigger"
+      ],
+      "sample_content": [
+        "threshold values | environmental changes | time schedules | device status | user presence | system events",
+        "threshold values | environmental changes | time schedules | device status | user presence | system events",
+        "threshold values | environmental changes | time schedules | device status | user presence | system events",
+        "threshold values | environmental changes | time schedules | device status | user presence | system events",
+        "threshold values | environmental changes | time schedules | device status | user presence | system events"
+      ],
+      "pattern_matches": {
+        "motion": 0,
+        "temperature": 0,
+        "humidity": 0,
+        "light": 0,
+        "sound": 0,
+        "trigger": 0
+      },
+      "match_percentage": 0.0,
+      "is_misaligned": true
+    }
+  ],
+  "content_swaps": [
+    {
+      "current_column": "Metafield: smart_home.automations [namespace:key]",
+      "current_key": "smart_home.automations [namespace:key]",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "smart automation capabilities: threshold_alerts, data_logging, smart_triggers | intelligent triggers"
+    },
+    {
+      "current_column": "Metafield: smart_home.automations [namespace:key]",
+      "current_key": "smart_home.automations [namespace:key]",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "smart automation capabilities: threshold_alerts, data_logging, smart_triggers | intelligent triggers"
+    },
+    {
+      "current_column": "Metafield: smart_home.automations [namespace:key]",
+      "current_key": "smart_home.automations [namespace:key]",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart automation capabilities: threshold_alerts, data_logging, smart_triggers | intelligent triggers"
+    },
+    {
+      "current_column": "Metafield: device.trigger_conditions",
+      "current_key": "device.trigger_conditions",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "threshold values | environmental changes | time schedules | device status | user presence | system e"
+    },
+    {
+      "current_column": "Metafield: device.response_actions",
+      "current_key": "device.response_actions",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "data logging | send notifications | trigger scenes | adjust settings | system alerts | device coordi"
+    },
+    {
+      "current_column": "Metafield: device.response_actions",
+      "current_key": "device.response_actions",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "data logging | send notifications | trigger scenes | adjust settings | system alerts | device coordi"
+    },
+    {
+      "current_column": "Metafield: device.response_actions",
+      "current_key": "device.response_actions",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "data logging | send notifications | trigger scenes | adjust settings | system alerts | device coordi"
+    },
+    {
+      "current_column": "Metafield: device.response_actions",
+      "current_key": "device.response_actions",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "data logging | send notifications | trigger scenes | adjust settings | system alerts | device coordi"
+    },
+    {
+      "current_column": "Metafield: device.response_actions",
+      "current_key": "device.response_actions",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "data logging | send notifications | trigger scenes | adjust settings | system alerts | device coordi"
+    },
+    {
+      "current_column": "Metafield: automation.rule_definitions",
+      "current_key": "automation.rule_definitions",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "if-then automation rules | conditional logic | multi-trigger scenarios | time-based conditions | dev"
+    },
+    {
+      "current_column": "Metafield: automation.rule_definitions",
+      "current_key": "automation.rule_definitions",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "if-then automation rules | conditional logic | multi-trigger scenarios | time-based conditions | dev"
+    },
+    {
+      "current_column": "Metafield: automation.scheduling_capabilities",
+      "current_key": "automation.scheduling_capabilities",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "custom schedules | recurring automation | time-zone awareness | daylight saving adjustment | calenda"
+    },
+    {
+      "current_column": "Metafield: automation.scheduling_capabilities",
+      "current_key": "automation.scheduling_capabilities",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "custom schedules | recurring automation | time-zone awareness | daylight saving adjustment | calenda"
+    },
+    {
+      "current_column": "Metafield: automation.alert_customization",
+      "current_key": "automation.alert_customization",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "custom notification tones | alert priorities | quiet hours | notification filtering | multi-channel "
+    },
+    {
+      "current_column": "Metafield: automation.alert_customization",
+      "current_key": "automation.alert_customization",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "custom notification tones | alert priorities | quiet hours | notification filtering | multi-channel "
+    },
+    {
+      "current_column": "Metafield: automation.alert_customization",
+      "current_key": "automation.alert_customization",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "custom notification tones | alert priorities | quiet hours | notification filtering | multi-channel "
+    },
+    {
+      "current_column": "Metafield: automation.energy_management",
+      "current_key": "automation.energy_management",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "power optimization | sleep modes | battery monitoring | energy-efficient operation | solar compatibi"
+    },
+    {
+      "current_column": "Metafield: automation.energy_management",
+      "current_key": "automation.energy_management",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "power optimization | sleep modes | battery monitoring | energy-efficient operation | solar compatibi"
+    },
+    {
+      "current_column": "Metafield: automation.geofencing_support",
+      "current_key": "automation.geofencing_support",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "location-based automation | home/away detection | arrival/departure triggers | gps integration | mul"
+    },
+    {
+      "current_column": "Metafield: automation.geofencing_support",
+      "current_key": "automation.geofencing_support",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "location-based automation | home/away detection | arrival/departure triggers | gps integration | mul"
+    },
+    {
+      "current_column": "Metafield: automation.weather_integration",
+      "current_key": "automation.weather_integration",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "weather-based automation | storm detection | temperature adjustments | seasonal settings | weather a"
+    },
+    {
+      "current_column": "Metafield: automation.weather_integration",
+      "current_key": "automation.weather_integration",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "weather-based automation | storm detection | temperature adjustments | seasonal settings | weather a"
+    },
+    {
+      "current_column": "Metafield: automation.weather_integration",
+      "current_key": "automation.weather_integration",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "weather-based automation | storm detection | temperature adjustments | seasonal settings | weather a"
+    },
+    {
+      "current_column": "Metafield: smart_home.connected_scenes [namespace:key]",
+      "current_key": "smart_home.connected_scenes [namespace:key]",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "participates in smart home scenes: climate_control, energy_management, safety | custom scene creatio"
+    },
+    {
+      "current_column": "Metafield: smart_home.connected_scenes [namespace:key]",
+      "current_key": "smart_home.connected_scenes [namespace:key]",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "participates in smart home scenes: climate_control, energy_management, safety | custom scene creatio"
+    },
+    {
+      "current_column": "Metafield: smart_home.connected_scenes [namespace:key]",
+      "current_key": "smart_home.connected_scenes [namespace:key]",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "participates in smart home scenes: climate_control, energy_management, safety | custom scene creatio"
+    },
+    {
+      "current_column": "Metafield: smart_home.connected_scenes [namespace:key]",
+      "current_key": "smart_home.connected_scenes [namespace:key]",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "participates in smart home scenes: climate_control, energy_management, safety | custom scene creatio"
+    },
+    {
+      "current_column": "Metafield: scenes.participation_roles",
+      "current_key": "scenes.participation_roles",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "environmental monitor | automation trigger | data provider | scene participant | system sensor"
+    },
+    {
+      "current_column": "Metafield: scenes.participation_roles",
+      "current_key": "scenes.participation_roles",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "environmental monitor | automation trigger | data provider | scene participant | system sensor"
+    },
+    {
+      "current_column": "Metafield: scenes.activation_methods",
+      "current_key": "scenes.activation_methods",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "voice commands | mobile app control | automatic triggers | schedule-based | geofencing | manual acti"
+    },
+    {
+      "current_column": "Metafield: scenes.activation_methods",
+      "current_key": "scenes.activation_methods",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "voice commands | mobile app control | automatic triggers | schedule-based | geofencing | manual acti"
+    },
+    {
+      "current_column": "Metafield: scenes.activation_methods",
+      "current_key": "scenes.activation_methods",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "voice commands | mobile app control | automatic triggers | schedule-based | geofencing | manual acti"
+    },
+    {
+      "current_column": "Metafield: scenes.activation_methods",
+      "current_key": "scenes.activation_methods",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "voice commands | mobile app control | automatic triggers | schedule-based | geofencing | manual acti"
+    },
+    {
+      "current_column": "Metafield: scenes.compatible_devices",
+      "current_key": "scenes.compatible_devices",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "smart lights | security systems | door locks | thermostats | smart speakers | other heyzack devices "
+    },
+    {
+      "current_column": "Metafield: scenes.coordination_protocols",
+      "current_key": "scenes.coordination_protocols",
+      "likely_source_key": "user_experience.two_way_audio",
+      "confidence": 100.0,
+      "sample_content": "wi-fi mesh coordination | zigbee integration | z-wave compatibility | matter protocol | thread suppo"
+    },
+    {
+      "current_column": "Metafield: scenes.coordination_protocols",
+      "current_key": "scenes.coordination_protocols",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "wi-fi mesh coordination | zigbee integration | z-wave compatibility | matter protocol | thread suppo"
+    },
+    {
+      "current_column": "Metafield: scenes.security_integration",
+      "current_key": "scenes.security_integration",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "security monitoring | threat detection | system integration | alert coordination | emergency respons"
+    },
+    {
+      "current_column": "Metafield: scenes.security_integration",
+      "current_key": "scenes.security_integration",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "security monitoring | threat detection | system integration | alert coordination | emergency respons"
+    },
+    {
+      "current_column": "Metafield: scenes.lighting_automation",
+      "current_key": "scenes.lighting_automation",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "motion-triggered lighting | pathway illumination | security lighting | welcome lighting | energy-eff"
+    },
+    {
+      "current_column": "Metafield: scenes.lighting_automation",
+      "current_key": "scenes.lighting_automation",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "motion-triggered lighting | pathway illumination | security lighting | welcome lighting | energy-eff"
+    },
+    {
+      "current_column": "Metafield: scenes.climate_control",
+      "current_key": "scenes.climate_control",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "temperature-based automation | hvac integration | energy optimization | comfort scheduling | presenc"
+    },
+    {
+      "current_column": "Metafield: scenes.climate_control",
+      "current_key": "scenes.climate_control",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "temperature-based automation | hvac integration | energy optimization | comfort scheduling | presenc"
+    },
+    {
+      "current_column": "Metafield: scenes.climate_control",
+      "current_key": "scenes.climate_control",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "temperature-based automation | hvac integration | energy optimization | comfort scheduling | presenc"
+    },
+    {
+      "current_column": "Metafield: scenes.entertainment_sync",
+      "current_key": "scenes.entertainment_sync",
+      "likely_source_key": "user_experience.two_way_audio",
+      "confidence": 100.0,
+      "sample_content": "media system integration | audio/video coordination | entertainment scenes | ambient lighting sync |"
+    },
+    {
+      "current_column": "Metafield: scenes.entertainment_sync",
+      "current_key": "scenes.entertainment_sync",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "media system integration | audio/video coordination | entertainment scenes | ambient lighting sync |"
+    },
+    {
+      "current_column": "Metafield: scenes.entertainment_sync",
+      "current_key": "scenes.entertainment_sync",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "media system integration | audio/video coordination | entertainment scenes | ambient lighting sync |"
+    },
+    {
+      "current_column": "Metafield: scenes.entertainment_sync",
+      "current_key": "scenes.entertainment_sync",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "media system integration | audio/video coordination | entertainment scenes | ambient lighting sync |"
+    },
+    {
+      "current_column": "Metafield: scenes.emergency_protocols",
+      "current_key": "scenes.emergency_protocols",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "emergency alert system | automatic recording | emergency contacts | siren activation | emergency lig"
+    },
+    {
+      "current_column": "Metafield: scenes.emergency_protocols",
+      "current_key": "scenes.emergency_protocols",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "emergency alert system | automatic recording | emergency contacts | siren activation | emergency lig"
+    },
+    {
+      "current_column": "Metafield: scenes.emergency_protocols",
+      "current_key": "scenes.emergency_protocols",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "emergency alert system | automatic recording | emergency contacts | siren activation | emergency lig"
+    },
+    {
+      "current_column": "Metafield: device.multi_device_coordination",
+      "current_key": "device.multi_device_coordination",
+      "likely_source_key": "user_experience.two_way_audio",
+      "confidence": 100.0,
+      "sample_content": "seamless device coordination | synchronized responses | group actions | mesh network communication |"
+    },
+    {
+      "current_column": "Metafield: device.multi_device_coordination",
+      "current_key": "device.multi_device_coordination",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "seamless device coordination | synchronized responses | group actions | mesh network communication |"
+    },
+    {
+      "current_column": "Metafield: device.multi_device_coordination",
+      "current_key": "device.multi_device_coordination",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "seamless device coordination | synchronized responses | group actions | mesh network communication |"
+    },
+    {
+      "current_column": "Metafield: device.cross_device_communication",
+      "current_key": "device.cross_device_communication",
+      "likely_source_key": "user_experience.two_way_audio",
+      "confidence": 100.0,
+      "sample_content": "inter-device messaging | status synchronization | coordinated responses | network mesh communication"
+    },
+    {
+      "current_column": "Metafield: device.cross_device_communication",
+      "current_key": "device.cross_device_communication",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "inter-device messaging | status synchronization | coordinated responses | network mesh communication"
+    },
+    {
+      "current_column": "Metafield: device.ecosystem_roles",
+      "current_key": "device.ecosystem_roles",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "environmental sensor | data collection point | automation trigger | system monitor | status reporter"
+    },
+    {
+      "current_column": "Metafield: device.ecosystem_roles",
+      "current_key": "device.ecosystem_roles",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "environmental sensor | data collection point | automation trigger | system monitor | status reporter"
+    },
+    {
+      "current_column": "Metafield: device.hub_requirements",
+      "current_key": "device.hub_requirements",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "optional hub support | direct wi-fi connection | cloud-based coordination | local processing capabil"
+    },
+    {
+      "current_column": "Metafield: device.mesh_network_support",
+      "current_key": "device.mesh_network_support",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "wi-fi mesh participation | signal extension | network redundancy | self-healing network | range opti"
+    },
+    {
+      "current_column": "Metafield: device.device_grouping",
+      "current_key": "device.device_grouping",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart device groups | zone-based organization | functional grouping | synchronized group actions | g"
+    },
+    {
+      "current_column": "Metafield: user_experience.voice_control",
+      "current_key": "user_experience.voice_control",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "voice command support | natural language processing | multi-language support | voice recognition | h"
+    },
+    {
+      "current_column": "Metafield: user_experience.mobile_app_features",
+      "current_key": "user_experience.mobile_app_features",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "real-time monitoring | historical data | custom alerts | device settings | automation control | stat"
+    },
+    {
+      "current_column": "Metafield: user_experience.mobile_app_features",
+      "current_key": "user_experience.mobile_app_features",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "real-time monitoring | historical data | custom alerts | device settings | automation control | stat"
+    },
+    {
+      "current_column": "Metafield: user_experience.two_way_audio",
+      "current_key": "user_experience.two_way_audio",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "audio communication capability | sound detection | audio alerts | voice feedback | sound level monit"
+    },
+    {
+      "current_column": "Metafield: user_experience.two_way_audio",
+      "current_key": "user_experience.two_way_audio",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "audio communication capability | sound detection | audio alerts | voice feedback | sound level monit"
+    },
+    {
+      "current_column": "Metafield: user_experience.two_way_audio",
+      "current_key": "user_experience.two_way_audio",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "audio communication capability | sound detection | audio alerts | voice feedback | sound level monit"
+    },
+    {
+      "current_column": "Metafield: user_experience.remote_monitoring",
+      "current_key": "user_experience.remote_monitoring",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "remote sensor monitoring | real-time data access | threshold alerts | historical tracking | status m"
+    },
+    {
+      "current_column": "Metafield: user_experience.remote_monitoring",
+      "current_key": "user_experience.remote_monitoring",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "remote sensor monitoring | real-time data access | threshold alerts | historical tracking | status m"
+    },
+    {
+      "current_column": "Metafield: user_experience.smart_notifications",
+      "current_key": "user_experience.smart_notifications",
+      "likely_source_key": "device.emergency_response",
+      "confidence": 100.0,
+      "sample_content": "intelligent notification filtering | priority-based alerts | custom notification rules | multi-chann"
+    },
+    {
+      "current_column": "Metafield: user_experience.smart_notifications",
+      "current_key": "user_experience.smart_notifications",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "intelligent notification filtering | priority-based alerts | custom notification rules | multi-chann"
+    },
+    {
+      "current_column": "Metafield: user_experience.smart_notifications",
+      "current_key": "user_experience.smart_notifications",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "intelligent notification filtering | priority-based alerts | custom notification rules | multi-chann"
+    },
+    {
+      "current_column": "Metafield: user_experience.family_sharing",
+      "current_key": "user_experience.family_sharing",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "multi-user access | family member permissions | shared device control | individual preferences | acc"
+    },
+    {
+      "current_column": "Metafield: user_experience.gesture_control",
+      "current_key": "user_experience.gesture_control",
+      "likely_source_key": "device.trigger_conditions",
+      "confidence": 100.0,
+      "sample_content": "hand gesture recognition | motion-based control | contactless operation | gesture customization | in"
+    },
+    {
+      "current_column": "Metafield: user_experience.learning_preferences",
+      "current_key": "user_experience.learning_preferences",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "user behavior learning | preference adaptation | smart recommendations | usage pattern analysis | pe"
+    },
+    {
+      "current_column": "Metafield: smart_home.integration_platforms",
+      "current_key": "smart_home.integration_platforms",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "apple homekit | google assistant | amazon alexa | samsung smartthings | matter protocol | ifttt | ho"
+    },
+    {
+      "current_column": "Metafield: smart_home.integration_platforms",
+      "current_key": "smart_home.integration_platforms",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "apple homekit | google assistant | amazon alexa | samsung smartthings | matter protocol | ifttt | ho"
+    },
+    {
+      "current_column": "Metafield: smart_home.integration_platforms",
+      "current_key": "smart_home.integration_platforms",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "apple homekit | google assistant | amazon alexa | samsung smartthings | matter protocol | ifttt | ho"
+    },
+    {
+      "current_column": "Metafield: device.connectivity_protocols",
+      "current_key": "device.connectivity_protocols",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "wi-fi 6 support | bluetooth 5.0 | zigbee 3.0 | z-wave plus | matter/thread | 2.4ghz/5ghz dual-band |"
+    },
+    {
+      "current_column": "Metafield: platform.apple_homekit",
+      "current_key": "platform.apple_homekit",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "native homekit integration | siri voice control | home app compatibility | homekit secure video | au"
+    },
+    {
+      "current_column": "Metafield: platform.apple_homekit",
+      "current_key": "platform.apple_homekit",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "native homekit integration | siri voice control | home app compatibility | homekit secure video | au"
+    },
+    {
+      "current_column": "Metafield: platform.apple_homekit",
+      "current_key": "platform.apple_homekit",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "native homekit integration | siri voice control | home app compatibility | homekit secure video | au"
+    },
+    {
+      "current_column": "Metafield: platform.google_assistant",
+      "current_key": "platform.google_assistant",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "google assistant compatibility | voice control | google home integration | nest ecosystem support | "
+    },
+    {
+      "current_column": "Metafield: platform.google_assistant",
+      "current_key": "platform.google_assistant",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "google assistant compatibility | voice control | google home integration | nest ecosystem support | "
+    },
+    {
+      "current_column": "Metafield: platform.amazon_alexa",
+      "current_key": "platform.amazon_alexa",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "amazon alexa support | echo device integration | voice commands | alexa skills | smart home routines"
+    },
+    {
+      "current_column": "Metafield: platform.amazon_alexa",
+      "current_key": "platform.amazon_alexa",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "amazon alexa support | echo device integration | voice commands | alexa skills | smart home routines"
+    },
+    {
+      "current_column": "Metafield: platform.samsung_smartthings",
+      "current_key": "platform.samsung_smartthings",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "smartthings hub compatibility | samsung ecosystem integration | smartthings app control | automation"
+    },
+    {
+      "current_column": "Metafield: platform.samsung_smartthings",
+      "current_key": "platform.samsung_smartthings",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smartthings hub compatibility | samsung ecosystem integration | smartthings app control | automation"
+    },
+    {
+      "current_column": "Metafield: platform.samsung_smartthings",
+      "current_key": "platform.samsung_smartthings",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "smartthings hub compatibility | samsung ecosystem integration | smartthings app control | automation"
+    },
+    {
+      "current_column": "Metafield: mm-google-shopping.custom_label_3",
+      "current_key": "mm-google-shopping.custom_label_3",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "ai-powered"
+    },
+    {
+      "current_column": "Metafield: mm-google-shopping.product_highlight",
+      "current_key": "mm-google-shopping.product_highlight",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart home sensor with intelligent automation and multi-platform compatibility"
+    },
+    {
+      "current_column": "Metafield: mm-google-shopping.energy_efficiency_class",
+      "current_key": "mm-google-shopping.energy_efficiency_class",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "energy star certified"
+    },
+    {
+      "current_column": "Metafield: shopify--discovery--product_recommendation.related_products",
+      "current_key": "shopify--discovery--product_recommendation.related_products",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "smart hubs, automation controllers, compatible sensors, smart switches, monitoring devices"
+    },
+    {
+      "current_column": "Metafield: shopify--discovery--product_recommendation.related_products",
+      "current_key": "shopify--discovery--product_recommendation.related_products",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart hubs, automation controllers, compatible sensors, smart switches, monitoring devices"
+    },
+    {
+      "current_column": "Metafield: shopify--discovery--product_recommendation.complementary_products",
+      "current_key": "shopify--discovery--product_recommendation.complementary_products",
+      "likely_source_key": "smart_home.multi_device_coordination",
+      "confidence": 100.0,
+      "sample_content": "smart home hub, cloud storage plan, professional installation, extended warranty, mounting hardware"
+    },
+    {
+      "current_column": "Metafield: descriptors.care_guide",
+      "current_key": "descriptors.care_guide",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "clean with soft, dry cloth. avoid harsh chemicals. check battery monthly. update firmware regularly."
+    },
+    {
+      "current_column": "Metafield: descriptors.subtitle",
+      "current_key": "descriptors.subtitle",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart home sensor with automation"
+    },
+    {
+      "current_column": "Metafield: custom.key_benefits",
+      "current_key": "custom.key_benefits",
+      "likely_source_key": "smart_home.automations",
+      "confidence": 100.0,
+      "sample_content": "smart automation, energy efficient, easy setup, multi-platform support, reliable monitoring"
+    },
+    {
+      "current_column": "Metafield: custom.key_benefits",
+      "current_key": "custom.key_benefits",
+      "likely_source_key": "device.power_management",
+      "confidence": 100.0,
+      "sample_content": "smart automation, energy efficient, easy setup, multi-platform support, reliable monitoring"
+    },
+    {
+      "current_column": "Metafield: custom.compatibility_info",
+      "current_key": "custom.compatibility_info",
+      "likely_source_key": "smart_home.voice_control",
+      "confidence": 100.0,
+      "sample_content": "compatible with ios 12+, android 8+, wi-fi 2.4ghz/5ghz, homekit, alexa, google assistant"
+    },
+    {
+      "current_column": "Metafield: custom.installation_guide",
+      "current_key": "custom.installation_guide",
+      "likely_source_key": "user_experience.mobile_app",
+      "confidence": 100.0,
+      "sample_content": "1. download app 2. insert batteries 3. connect to wi-fi 4. choose location 5. mount sensor 6. test o"
+    }
+  ],
+  "recommendations": [
+    "Column mapping needs to be fixed in the generator",
+    "Verify metafield_generators dictionary keys match CSV headers exactly",
+    "Check for off-by-one errors in column indexing",
+    "Content is being written to wrong columns - check CSV writing logic",
+    "Verify column order matches metafield generation order"
+  ]
+}

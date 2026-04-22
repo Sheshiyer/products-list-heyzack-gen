@@ -1,0 +1,24 @@
+{
+  "timestamp": "2025-09-17T01:01:22.128770",
+  "input_file": "smart_home_products_final_metafields.csv",
+  "output_file": "smart_home_products_properly_aligned.csv",
+  "total_rows": 77,
+  "total_columns": 108,
+  "metafield_columns": 68,
+  "fixed_columns": 7,
+  "fixed_column_names": [
+    "Metafield: device.hub_requirements",
+    "Metafield: device.failover_capabilities",
+    "Metafield: user_experience.voice_control",
+    "Metafield: user_experience.mobile_app_features",
+    "Metafield: user_experience.two_way_audio",
+    "Metafield: user_experience.remote_monitoring",
+    "Metafield: user_experience.smart_notifications"
+  ],
+  "device_type_distribution": {
+    "doorbell": 0,
+    "camera": 0,
+    "sensor": 77
+  },
+  "status": "completed"
+}

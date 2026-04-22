@@ -1,0 +1,1096 @@
+{
+  "timestamp": "2025-09-16T19:01:00.696291",
+  "total_products": 77,
+  "total_metafields": 68,
+  "alignment_issues": [
+    {
+      "row": 2,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 3,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 4,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 5,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 6,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 7,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 8,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 9,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 10,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 11,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 12,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 13,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 14,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 15,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 16,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 17,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 18,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 19,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 20,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 21,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 22,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 23,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 24,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 25,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 26,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 27,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 28,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 29,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 30,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 31,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 32,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 33,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 34,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 35,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 36,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 37,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 38,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 39,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 40,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 41,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 42,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 43,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 44,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 45,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 46,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 47,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 48,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 49,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 50,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 51,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 52,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 53,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 54,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 55,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 56,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 57,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 58,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 59,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 60,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 61,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 62,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 63,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 64,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 65,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 66,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 67,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 68,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 69,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 70,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 71,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 72,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 73,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 74,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 75,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 76,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 77,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    },
+    {
+      "row": 78,
+      "column": "Metafield: user_experience.two_way_audio",
+      "metafield_key": "user_experience.two_way_audio",
+      "expected_patterns": [
+        "two-way audio",
+        "communication",
+        "talk",
+        "audio",
+        "conversation"
+      ],
+      "content_preview": "enhanced camera functionality with smart home integration",
+      "issue": "Content does not match expected patterns"
+    }
+  ],
+  "content_quality_issues": [],
+  "missing_content_issues": [],
+  "generic_content_issues": [],
+  "validation_summary": {
+    "total_issues": 77,
+    "alignment_issues_count": 77,
+    "content_quality_issues_count": 0,
+    "missing_content_issues_count": 0,
+    "generic_content_issues_count": 0,
+    "validation_status": "NON-COMPLIANT"
+  }
+}

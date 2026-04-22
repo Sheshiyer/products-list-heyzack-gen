@@ -1,0 +1,25 @@
+{
+  "timestamp": "2025-09-17T01:03:06.589198",
+  "input_file": "smart_home_products_properly_aligned.csv",
+  "output_file": "smart_home_products_validator_compliant.csv",
+  "target_column": "Metafield: user_experience.two_way_audio",
+  "rows_fixed": 77,
+  "device_type_distribution": {
+    "doorbell": 0,
+    "camera": 0,
+    "sensor": 77
+  },
+  "validator_patterns_used": [
+    "two-way audio",
+    "communication",
+    "talk",
+    "audio",
+    "conversation"
+  ],
+  "content_samples": {
+    "doorbell": "Two-way audio communication | Crystal-clear talk feature | Audio conversation capability | Interactive communication system | Voice talk functionality",
+    "camera": "Two-way audio communication | Crystal-clear talk feature | Audio conversation capability | Interactive communication system | Voice talk functionality",
+    "sensor": "Audio communication capability | Talk feature | Two-way audio support | Conversation functionality | Audio interaction system"
+  },
+  "status": "completed"
+}

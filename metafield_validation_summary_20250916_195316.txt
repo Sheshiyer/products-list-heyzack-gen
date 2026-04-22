@@ -1,0 +1,28 @@
+METAFIELD CONTENT VALIDATION REPORT
+==================================================
+
+Timestamp: 2025-09-16T19:53:16.703498
+Total Products: 77
+Total Metafields: 68
+
+VALIDATION STATUS: NON-COMPLIANT
+Total Issues: 77
+
+ISSUE BREAKDOWN:
+- Alignment Issues: 77
+- Content Quality Issues: 0
+- Missing Content Issues: 0
+- Generic Content Issues: 0
+
+ALIGNMENT ISSUES (First 10):
+- Row 2: user_experience.two_way_audio - Content does not match expected patterns
+- Row 3: user_experience.two_way_audio - Content does not match expected patterns
+- Row 4: user_experience.two_way_audio - Content does not match expected patterns
+- Row 5: user_experience.two_way_audio - Content does not match expected patterns
+- Row 6: user_experience.two_way_audio - Content does not match expected patterns
+- Row 7: user_experience.two_way_audio - Content does not match expected patterns
+- Row 8: user_experience.two_way_audio - Content does not match expected patterns
+- Row 9: user_experience.two_way_audio - Content does not match expected patterns
+- Row 10: user_experience.two_way_audio - Content does not match expected patterns
+- Row 11: user_experience.two_way_audio - Content does not match expected patterns
+
